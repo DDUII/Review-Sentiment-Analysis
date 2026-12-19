@@ -1,0 +1,14 @@
+# Secrets
+.env
+*.key
+*.pem
+*.pfx
+
+# Review data
+*.csv
+*.xlsx
+
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
